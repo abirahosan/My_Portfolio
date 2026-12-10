@@ -7,7 +7,7 @@ import Button from './Button';
 
 const SOCIALS = [
   { label: 'GitHub', handle: 'abirahosan', href: 'https://github.com/abirahosan' },
-  { label: 'LinkedIn', handle: 'Abir Ahosan Ratul', href: 'https://www.linkedin.com/in/abir-ahosan-b250583b3/' },
+  { label: 'LinkedIn', handle: 'Abir Ahosan Ratul', href: 'https://www.linkedin.com/in/abir-ahosan-ratul/' },
 ];
 
 function RevealItem({ children, delay = 0, direction = 'up' }: {
