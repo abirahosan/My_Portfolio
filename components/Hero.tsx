@@ -15,6 +15,8 @@ const NAV_ITEMS = [
   { label: 'Contact',  href: '#contact' },
 ];
 
+const BLOG_URL = 'https://abirahosan.github.io/abir-blog/';
+
 export default function Hero() {
   const heroRef = useRef<HTMLDivElement>(null);
   const [sceneScroll, setSceneScroll] = useState(0);
@@ -50,6 +52,7 @@ export default function Hero() {
             AAR
           </motion.a>
 
+          <div className="flex items-center gap-3">
           {/* Desktop nav */}
           <div className="hidden md:flex items-center gap-1">
             {NAV_ITEMS.map((item, i) => (
@@ -66,6 +69,11 @@ export default function Hero() {
             ))}
           </div>
 
+          {/* Blog, on every screen size */}
+          <Button href={BLOG_URL} external variant="outline" size="sm">
+            Blog <span aria-hidden="true">↗</span>
+          </Button>
+
           {/* Mobile hamburger */}
           <button
             className="md:hidden flex flex-col justify-center gap-1.5 p-2"
@@ -76,6 +84,7 @@ export default function Hero() {
             <motion.span animate={{ opacity: menuOpen ? 0 : 1 }} transition={{ duration: 0.2 }} className="block w-6 h-px bg-ink-primary" />
             <motion.span animate={{ rotate: menuOpen ? -45 : 0, y: menuOpen ? -8 : 0 }} transition={{ duration: 0.2 }} className="block w-6 h-px bg-ink-primary origin-center" />
           </button>
+          </div>
         </div>
 
         {/* Mobile dropdown */}
